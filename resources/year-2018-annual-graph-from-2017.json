@@ -1,0 +1,233 @@
+{
+  "schema": "alpha60.annual-graph-continuation/1",
+  "year": 2018,
+  "source_year": 2017,
+  "source_revision": "a5696d5ad3589467f24435694f5b7703c9d89529",
+  "input_sha256": "ef22b7099d5255f77b342f022afba47ef81b7e1bfa5ca0b03fb1fce38217606a",
+  "week_fields": [
+    "week_of_year",
+    "sample_week",
+    "downloaders"
+  ],
+  "series": {
+    "blade-runner-2049": {
+      "title": "Blade Runner 2049",
+      "audit": "docs/itemized/blade-runner-2049-sample-cache-audit.md",
+      "weekly_product": "data/json/blade-runner-2049-week.json",
+      "weekly_blob": "acd929a6e1c10e189bed4fa5bdd67344e1c9d02e",
+      "weeks": [
+        [
+          1,
+          2,
+          1614047
+        ],
+        [
+          2,
+          3,
+          1837311
+        ],
+        [
+          3,
+          4,
+          2999819
+        ],
+        [
+          4,
+          5,
+          3717107
+        ],
+        [
+          5,
+          6,
+          4362963
+        ],
+        [
+          6,
+          7,
+          5097750
+        ],
+        [
+          7,
+          8,
+          5739156
+        ],
+        [
+          8,
+          9,
+          6314473
+        ],
+        [
+          9,
+          10,
+          6844025
+        ],
+        [
+          10,
+          11,
+          7303450
+        ],
+        [
+          11,
+          12,
+          7713081
+        ],
+        [
+          12,
+          13,
+          8088496
+        ],
+        [
+          13,
+          14,
+          8193457
+        ]
+      ]
+    },
+    "screeners": {
+      "title": "Screeners 2017-2018",
+      "audit": "docs/itemized/screeners-sample-cache-audit.md",
+      "weekly_product": "data/json/screeners-week.json",
+      "weekly_blob": "531537131658006484c1d64c6ae4394a340c874f",
+      "weeks": [
+        [
+          1,
+          3,
+          1530075
+        ],
+        [
+          2,
+          4,
+          2218392
+        ],
+        [
+          3,
+          5,
+          4291096
+        ],
+        [
+          4,
+          6,
+          5555786
+        ],
+        [
+          5,
+          7,
+          6624920
+        ],
+        [
+          6,
+          8,
+          7797814
+        ],
+        [
+          7,
+          9,
+          8895303
+        ],
+        [
+          8,
+          10,
+          10205294
+        ],
+        [
+          9,
+          11,
+          11450190
+        ],
+        [
+          10,
+          12,
+          12412224
+        ],
+        [
+          11,
+          13,
+          13209349
+        ],
+        [
+          12,
+          14,
+          13916689
+        ],
+        [
+          13,
+          15,
+          14115623
+        ]
+      ]
+    },
+    "star-wars-last-jedi": {
+      "title": "Star Wars The Last Jedi",
+      "audit": "docs/itemized/star-wars-last-jedi-sample-cache-audit.md",
+      "weekly_product": "data/json/star-wars-last-jedi-week.json",
+      "weekly_blob": "7b8d10b2e7494a58c7cf12be3a5b25c15feb7638",
+      "weeks": [
+        [
+          1,
+          2,
+          390033
+        ],
+        [
+          2,
+          3,
+          442881
+        ],
+        [
+          3,
+          4,
+          746072
+        ],
+        [
+          4,
+          5,
+          1055089
+        ],
+        [
+          5,
+          6,
+          1385162
+        ],
+        [
+          6,
+          7,
+          1724404
+        ],
+        [
+          7,
+          8,
+          2023654
+        ],
+        [
+          8,
+          9,
+          2296708
+        ],
+        [
+          9,
+          10,
+          2572684
+        ],
+        [
+          10,
+          11,
+          3700492
+        ],
+        [
+          11,
+          12,
+          4839673
+        ],
+        [
+          12,
+          13,
+          5626342
+        ],
+        [
+          13,
+          14,
+          5837638
+        ]
+      ]
+    }
+  }
+}

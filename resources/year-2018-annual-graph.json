@@ -1,10 +1,10 @@
 {
   "schema": "alpha60.results-annual-graph/1",
   "year": 2018,
-  "source_revision": "21b1d77fd7367f5ef6df7d4088632c0b837063a2",
-  "input_sha256": "d2ce0e1cb4da5b7f06a839b6c0def7d0d42c958397595a3794290dc2985a62e0",
+  "source_revision": "49eb0b649c725e5228b3f71aa8550c9cf174e9de",
+  "input_sha256": "8f26409223a3fc6be2d891ce8fdcfc6d9895a42185fbcdade2e65129952e4553",
   "generator_sha256": {
-    "annual_results_graph.py": "0c1b0be8659eda7fceea29e874837b787450e73d7eccec21a7828ad768d431dd",
+    "annual_results_graph.py": "1b81f19dea87695ead8505018a1bd4b1ba4448bad286d31a200fef52d4c62454",
     "annual-results-graph.css": "59cbd0ba33e69c837dcb195687e07ba02179141d1a1b0a6cdef1f864a34cd410",
     "izzi-weekly-graphs.cc": "76961484afed099c8a000b5ace64216c379e751d6a57b540566ba4a5f6ab433c",
     "izzi_weekly_graphs.py": "4030c1ee49453db8084345055443e2f3004bea2f6cf6ce7a5400b969da5e9a73",
@@ -32,7 +32,7 @@
   },
   "period": "week",
   "y_axis": {
-    "peak": 13948331,
+    "peak": 14115623,
     "maximum": 14500000,
     "ticks": [
       2000000,
@@ -44,7 +44,7 @@
       14000000
     ]
   },
-  "observations": 195,
+  "observations": 234,
   "coverage": {
     "3-percent-02": {
       "audit": "docs/itemized/3-percent-02-sample-cache-audit.html",
@@ -388,6 +388,43 @@
       "weeks": 6,
       "first_week": 26,
       "last_week": 31
+    },
+    "blade-runner-2049": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2017/docs/itemized/blade-runner-2049-sample-cache-audit.html",
+      "title": "Blade Runner 2049",
+      "weeks": 13,
+      "first_week": 1,
+      "last_week": 13
+    },
+    "screeners": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2017/docs/itemized/screeners-sample-cache-audit.html",
+      "title": "Screeners 2017-2018",
+      "weeks": 13,
+      "first_week": 1,
+      "last_week": 13
+    },
+    "star-wars-last-jedi": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2017/docs/itemized/star-wars-last-jedi-sample-cache-audit.html",
+      "title": "Star Wars The Last Jedi",
+      "weeks": 13,
+      "first_week": 1,
+      "last_week": 13
+    }
+  },
+  "sources": {
+    "2018": {
+      "revision": "49eb0b649c725e5228b3f71aa8550c9cf174e9de",
+      "input_sha256": "d2ce0e1cb4da5b7f06a839b6c0def7d0d42c958397595a3794290dc2985a62e0",
+      "series": 49,
+      "observations": 195
+    },
+    "2017": {
+      "revision": "a5696d5ad3589467f24435694f5b7703c9d89529",
+      "input_sha256": "ef22b7099d5255f77b342f022afba47ef81b7e1bfa5ca0b03fb1fce38217606a",
+      "snapshot": "resources/year-2018-annual-graph-from-2017.json",
+      "snapshot_sha256": "6ff99190b7385e537278632fefa6beeda5bd6e92ca86cc2e6d9e9ed397e7f919",
+      "series": 3,
+      "observations": 39
     }
   }
 }
