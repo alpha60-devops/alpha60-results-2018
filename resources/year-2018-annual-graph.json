@@ -1,0 +1,393 @@
+{
+  "schema": "alpha60.results-annual-graph/1",
+  "year": 2018,
+  "source_revision": "21b1d77fd7367f5ef6df7d4088632c0b837063a2",
+  "input_sha256": "d2ce0e1cb4da5b7f06a839b6c0def7d0d42c958397595a3794290dc2985a62e0",
+  "generator_sha256": {
+    "annual_results_graph.py": "0c1b0be8659eda7fceea29e874837b787450e73d7eccec21a7828ad768d431dd",
+    "annual-results-graph.css": "59cbd0ba33e69c837dcb195687e07ba02179141d1a1b0a6cdef1f864a34cd410",
+    "izzi-weekly-graphs.cc": "76961484afed099c8a000b5ace64216c379e751d6a57b540566ba4a5f6ab433c",
+    "izzi_weekly_graphs.py": "4030c1ee49453db8084345055443e2f3004bea2f6cf6ce7a5400b969da5e9a73",
+    "izzi-weekly-graph-hover.js": "ba50d7f921abc84ef9f66861edeac724153116464942cb04f6e1c12ca0935f53",
+    "src.js/izzi-graph-hover-txt-polyline-red-kusama.js": "2eba2a8a1dec1067fd30cb46f79b32c3dbe06340b8d445f9ceeb2c30f665dd55",
+    "resources.static/wasm/izzi-visualization.js": "ef5703e39429d3aa21813eb314259a38de239f3a1dae094484b697886b298397",
+    "resources.static/wasm/izzi-visualization.wasm": "01854e0a3e96566416030bafa854b3e40f9232dfcc1487ec02e0f6060e9aff6f"
+  },
+  "renderer": {
+    "library": "Izzi",
+    "default_layout": "izzi-standard",
+    "reference": "https://alpha60-devops.github.io/alpha60-results-animation/docs/disney_plus.html",
+    "interaction": "izzi-weekly-graph-hover.js",
+    "commit": "edec4ff80d4f6c8e6f89b3dcd76d2d5c68a6e122",
+    "line_graph_header_sha256": "e55b47d3c51ff635cee5567deab6139f382ea89b9c8d3b06e527eb69e9fe5ca4",
+    "renderer_sha256": "76961484afed099c8a000b5ace64216c379e751d6a57b540566ba4a5f6ab433c",
+    "wrapper_sha256": "4030c1ee49453db8084345055443e2f3004bea2f6cf6ce7a5400b969da5e9a73",
+    "interaction_sha256": "ba50d7f921abc84ef9f66861edeac724153116464942cb04f6e1c12ca0935f53",
+    "functions": [
+      "svg::make_line_graph",
+      "svg::make_line_graph_annotations",
+      "svg::transform_to_graph_points",
+      "svg::make_marker_instance"
+    ]
+  },
+  "period": "week",
+  "y_axis": {
+    "peak": 13948331,
+    "maximum": 14500000,
+    "ticks": [
+      2000000,
+      4000000,
+      6000000,
+      8000000,
+      10000000,
+      12000000,
+      14000000
+    ]
+  },
+  "observations": 195,
+  "coverage": {
+    "3-percent-02": {
+      "audit": "docs/itemized/3-percent-02-sample-cache-audit.html",
+      "title": "Three Percent",
+      "weeks": 6,
+      "first_week": 17,
+      "last_week": 22
+    },
+    "altered-carbon-01": {
+      "audit": "docs/itemized/altered-carbon-01-sample-cache-audit.html",
+      "title": "Altered Carbon",
+      "weeks": 9,
+      "first_week": 5,
+      "last_week": 13
+    },
+    "american-crime-story-201": {
+      "audit": "docs/itemized/american-crime-story-201-sample-cache-audit.html",
+      "title": "American Crime Story (american-crime-story-201)",
+      "weeks": 3,
+      "first_week": 3,
+      "last_week": 5
+    },
+    "american-crime-story-205": {
+      "audit": "docs/itemized/american-crime-story-205-sample-cache-audit.html",
+      "title": "American Crime Story (american-crime-story-205)",
+      "weeks": 4,
+      "first_week": 7,
+      "last_week": 10
+    },
+    "better-call-saul-406": {
+      "audit": "docs/itemized/better-call-saul-406-sample-cache-audit.html",
+      "title": "Better Call Saul",
+      "weeks": 3,
+      "first_week": 37,
+      "last_week": 39
+    },
+    "black-panther": {
+      "audit": "docs/itemized/black-panther-sample-cache-audit.html",
+      "title": "Black Panther",
+      "weeks": 8,
+      "first_week": 18,
+      "last_week": 25
+    },
+    "chilling-adventures-of-sabrina-01": {
+      "audit": "docs/itemized/chilling-adventures-of-sabrina-01-sample-cache-audit.html",
+      "title": "The Chilling Adventures of Sabrina",
+      "weeks": 1,
+      "first_week": 43,
+      "last_week": 43
+    },
+    "doctor-who-1101": {
+      "audit": "docs/itemized/doctor-who-1101-sample-cache-audit.html",
+      "title": "Doctor Who 2005 (doctor-who-1101)",
+      "weeks": 4,
+      "first_week": 41,
+      "last_week": 44
+    },
+    "doctor-who-1105": {
+      "audit": "docs/itemized/doctor-who-1105-sample-cache-audit.html",
+      "title": "Doctor Who 2005 (doctor-who-1105)",
+      "weeks": 2,
+      "first_week": 45,
+      "last_week": 46
+    },
+    "expanse-301": {
+      "audit": "docs/itemized/expanse-301-sample-cache-audit.html",
+      "title": "The Expanse (expanse-301)",
+      "weeks": 2,
+      "first_week": 15,
+      "last_week": 16
+    },
+    "expanse-313": {
+      "audit": "docs/itemized/expanse-313-sample-cache-audit.html",
+      "title": "The Expanse (expanse-313)",
+      "weeks": 1,
+      "first_week": 26,
+      "last_week": 26
+    },
+    "glow-02": {
+      "audit": "docs/itemized/glow-02-sample-cache-audit.html",
+      "title": "GLOW",
+      "weeks": 4,
+      "first_week": 26,
+      "last_week": 29
+    },
+    "good-fight-202": {
+      "audit": "docs/itemized/good-fight-202-sample-cache-audit.html",
+      "title": "The Good Fight (good-fight-202)",
+      "weeks": 3,
+      "first_week": 11,
+      "last_week": 13
+    },
+    "good-fight-205": {
+      "audit": "docs/itemized/good-fight-205-sample-cache-audit.html",
+      "title": "The Good Fight (good-fight-205)",
+      "weeks": 2,
+      "first_week": 14,
+      "last_week": 15
+    },
+    "good-fight-210": {
+      "audit": "docs/itemized/good-fight-210-sample-cache-audit.html",
+      "title": "The Good Fight (good-fight-210)",
+      "weeks": 4,
+      "first_week": 19,
+      "last_week": 22
+    },
+    "good-fight-213": {
+      "audit": "docs/itemized/good-fight-213-sample-cache-audit.html",
+      "title": "The Good Fight (good-fight-213)",
+      "weeks": 3,
+      "first_week": 22,
+      "last_week": 24
+    },
+    "handmaids-tale-201": {
+      "audit": "docs/itemized/handmaids-tale-201-sample-cache-audit.html",
+      "title": "The Handmaid's Tale (handmaids-tale-201)",
+      "weeks": 2,
+      "first_week": 17,
+      "last_week": 18
+    },
+    "handmaids-tale-208": {
+      "audit": "docs/itemized/handmaids-tale-208-sample-cache-audit.html",
+      "title": "The Handmaid's Tale (handmaids-tale-208)",
+      "weeks": 1,
+      "first_week": 23,
+      "last_week": 23
+    },
+    "handmaids-tale-213": {
+      "audit": "docs/itemized/handmaids-tale-213-sample-cache-audit.html",
+      "title": "The Handmaid's Tale (handmaids-tale-213)",
+      "weeks": 5,
+      "first_week": 28,
+      "last_week": 32
+    },
+    "house-of-cards-06": {
+      "audit": "docs/itemized/house-of-cards-06-sample-cache-audit.html",
+      "title": "House of Cards",
+      "weeks": 4,
+      "first_week": 44,
+      "last_week": 47
+    },
+    "human-flow": {
+      "audit": "docs/itemized/human-flow-sample-cache-audit.html",
+      "title": "Human Flow",
+      "weeks": 2,
+      "first_week": 15,
+      "last_week": 16
+    },
+    "into-the-badlands-308": {
+      "audit": "docs/itemized/into-the-badlands-308-sample-cache-audit.html",
+      "title": "Into The Badlands",
+      "weeks": 2,
+      "first_week": 25,
+      "last_week": 26
+    },
+    "legend-of-galactic-heroes-die-neue-these": {
+      "audit": "docs/itemized/legend-of-galactic-heroes-die-neue-these-sample-cache-audit.html",
+      "title": "Legend of the Galactic Heroes Die Neue These",
+      "weeks": 2,
+      "first_week": 14,
+      "last_week": 15
+    },
+    "luke-cage-02": {
+      "audit": "docs/itemized/luke-cage-02-sample-cache-audit.html",
+      "title": "Luke Cage",
+      "weeks": 15,
+      "first_week": 25,
+      "last_week": 39
+    },
+    "maniac-01": {
+      "audit": "docs/itemized/maniac-01-sample-cache-audit.html",
+      "title": "Maniac",
+      "weeks": 15,
+      "first_week": 38,
+      "last_week": 52
+    },
+    "marvelous-mrs-maisel-02": {
+      "audit": "docs/itemized/marvelous-mrs-maisel-02-sample-cache-audit.html",
+      "title": "Marvelous Mrs. Maisel",
+      "weeks": 4,
+      "first_week": 49,
+      "last_week": 52
+    },
+    "narcos-mexico-01": {
+      "audit": "docs/itemized/narcos-mexico-01-sample-cache-audit.html",
+      "title": "Narcos Mexico",
+      "weeks": 7,
+      "first_week": 46,
+      "last_week": 52
+    },
+    "orange-is-the-new-black-06": {
+      "audit": "docs/itemized/orange-is-the-new-black-06-sample-cache-audit.html",
+      "title": "Orange Is The New Black",
+      "weeks": 8,
+      "first_week": 30,
+      "last_week": 37
+    },
+    "orville-201": {
+      "audit": "docs/itemized/orville-201-sample-cache-audit.html",
+      "title": "The Orville",
+      "weeks": 1,
+      "first_week": 53,
+      "last_week": 53
+    },
+    "ozark-02": {
+      "audit": "docs/itemized/ozark-02-sample-cache-audit.html",
+      "title": "Ozark",
+      "weeks": 6,
+      "first_week": 35,
+      "last_week": 40
+    },
+    "queen-of-the-south-301": {
+      "audit": "docs/itemized/queen-of-the-south-301-sample-cache-audit.html",
+      "title": "Queen Of The South (queen-of-the-south-301)",
+      "weeks": 1,
+      "first_week": 25,
+      "last_week": 25
+    },
+    "queen-of-the-south-311": {
+      "audit": "docs/itemized/queen-of-the-south-311-sample-cache-audit.html",
+      "title": "Queen Of The South (queen-of-the-south-311)",
+      "weeks": 2,
+      "first_week": 35,
+      "last_week": 36
+    },
+    "queen-of-the-south-313": {
+      "audit": "docs/itemized/queen-of-the-south-313-sample-cache-audit.html",
+      "title": "Queen Of The South (queen-of-the-south-313)",
+      "weeks": 3,
+      "first_week": 37,
+      "last_week": 39
+    },
+    "random-acts-of-flyness-104": {
+      "audit": "docs/itemized/random-acts-of-flyness-104-sample-cache-audit.html",
+      "title": "Random Acts of Flyness (random-acts-of-flyness-104)",
+      "weeks": 2,
+      "first_week": 35,
+      "last_week": 36
+    },
+    "random-acts-of-flyness-106": {
+      "audit": "docs/itemized/random-acts-of-flyness-106-sample-cache-audit.html",
+      "title": "Random Acts of Flyness (random-acts-of-flyness-106)",
+      "weeks": 4,
+      "first_week": 36,
+      "last_week": 39
+    },
+    "romanoffs-101": {
+      "audit": "docs/itemized/romanoffs-101-sample-cache-audit.html",
+      "title": "The Romanoffs (romanoffs-101)",
+      "weeks": 3,
+      "first_week": 41,
+      "last_week": 43
+    },
+    "romanoffs-104": {
+      "audit": "docs/itemized/romanoffs-104-sample-cache-audit.html",
+      "title": "The Romanoffs (romanoffs-104)",
+      "weeks": 4,
+      "first_week": 43,
+      "last_week": 46
+    },
+    "romanoffs-108": {
+      "audit": "docs/itemized/romanoffs-108-sample-cache-audit.html",
+      "title": "The Romanoffs (romanoffs-108)",
+      "weeks": 4,
+      "first_week": 47,
+      "last_week": 50
+    },
+    "sense8-02.2": {
+      "audit": "docs/itemized/sense8-02.2-sample-cache-audit.html",
+      "title": "Sense8",
+      "weeks": 5,
+      "first_week": 23,
+      "last_week": 27
+    },
+    "star-trek-discovery-110": {
+      "audit": "docs/itemized/star-trek-discovery-110-sample-cache-audit.html",
+      "title": "Star Trek Discovery (star-trek-discovery-110)",
+      "weeks": 4,
+      "first_week": 2,
+      "last_week": 5
+    },
+    "star-trek-discovery-115": {
+      "audit": "docs/itemized/star-trek-discovery-115-sample-cache-audit.html",
+      "title": "Star Trek Discovery (star-trek-discovery-115)",
+      "weeks": 3,
+      "first_week": 7,
+      "last_week": 9
+    },
+    "walking-dead-811": {
+      "audit": "docs/itemized/walking-dead-811-sample-cache-audit.html",
+      "title": "The Walking Dead (walking-dead-811)",
+      "weeks": 3,
+      "first_week": 11,
+      "last_week": 13
+    },
+    "walking-dead-816": {
+      "audit": "docs/itemized/walking-dead-816-sample-cache-audit.html",
+      "title": "The Walking Dead (walking-dead-816)",
+      "weeks": 3,
+      "first_week": 16,
+      "last_week": 18
+    },
+    "walking-dead-908": {
+      "audit": "docs/itemized/walking-dead-908-sample-cache-audit.html",
+      "title": "The Walking Dead (walking-dead-908)",
+      "weeks": 5,
+      "first_week": 48,
+      "last_week": 52
+    },
+    "westworld-201": {
+      "audit": "docs/itemized/westworld-201-sample-cache-audit.html",
+      "title": "Westworld (westworld-201)",
+      "weeks": 2,
+      "first_week": 17,
+      "last_week": 18
+    },
+    "westworld-203": {
+      "audit": "docs/itemized/westworld-203-sample-cache-audit.html",
+      "title": "Westworld (westworld-203)",
+      "weeks": 3,
+      "first_week": 19,
+      "last_week": 21
+    },
+    "westworld-205": {
+      "audit": "docs/itemized/westworld-205-sample-cache-audit.html",
+      "title": "Westworld (westworld-205)",
+      "weeks": 3,
+      "first_week": 21,
+      "last_week": 23
+    },
+    "westworld-207": {
+      "audit": "docs/itemized/westworld-207-sample-cache-audit.html",
+      "title": "Westworld (westworld-207)",
+      "weeks": 2,
+      "first_week": 23,
+      "last_week": 24
+    },
+    "westworld-210": {
+      "audit": "docs/itemized/westworld-210-sample-cache-audit.html",
+      "title": "Westworld (westworld-210)",
+      "weeks": 6,
+      "first_week": 26,
+      "last_week": 31
+    }
+  }
+}
